@@ -1,12 +1,12 @@
-import { Button } from "@/components/Button";
-import { useEffect, useState } from "react";
-import { FaBars, FaXmark } from "react-icons/fa6";
+import { Button } from '@/components/Button';
+import { useEffect, useState } from 'react';
+import { FaBars, FaGithub, FaXmark } from 'react-icons/fa6';
 
 const navLinks = [
-  { href: "#about", label: "About" },
-  { href: "#project", label: "Projects" },
-  { href: "#experience", label: "Experience" },
-  { href: "#testimonial", label: "Testimonials" },
+  { href: '#hero', label: 'Home' },
+  { href: '#about', label: 'About' },
+  { href: '#project', label: 'Projects' },
+  { href: '#contact', label: 'Contact Me' },
 ];
 
 export const Navbar = () => {
@@ -18,15 +18,15 @@ export const Navbar = () => {
       setIsScrolled(window.scrollY > 50);
     };
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener('scroll', handleScroll);
 
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   return (
     <header
       className={`fixed top-0 left-0 right-0 transition-all duration-500 ${
-        isScrolled ? "glass-strong py-3" : "bg-transparent py-5"
+        isScrolled ? 'glass-strong py-3' : 'bg-transparent py-5'
       }  z-50`}
     >
       <nav className="container mx-auto px-6 flex items-center justify-between">
@@ -54,7 +54,14 @@ export const Navbar = () => {
 
         {/* CTA Button */}
         <div className="hidden md:block">
-          <Button size="sm">Contact Me</Button>
+          <Button
+            size="sm"
+            href="https://github.com/clarkRhazen0823"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <FaGithub /> Open Github
+          </Button>
         </div>
 
         {/* Mobile Menu Button */}
@@ -82,7 +89,7 @@ export const Navbar = () => {
             ))}
 
             <Button onClick={() => setIsMobileMenuOpen(false)}>
-              Contact Me
+              <FaGithub /> Open Github
             </Button>
           </div>
         </div>

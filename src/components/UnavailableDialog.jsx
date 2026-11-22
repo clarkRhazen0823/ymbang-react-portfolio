@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { LuX, LuCircleAlert } from 'react-icons/lu';
+import { LuCircleAlert, LuX } from 'react-icons/lu';
+import { Button } from '@/components/Button';
 
 export const UnavailableDialog = ({ isOpen, onClose, projectTitle, type }) => {
   const dialogRef = useRef(null);
@@ -52,12 +53,13 @@ export const UnavailableDialog = ({ isOpen, onClose, projectTitle, type }) => {
         </p>
 
         <div className="pt-2 flex justify-end">
-          <button
+          <Button
+            type="button"
             onClick={onClose}
-            className="px-5 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity"
+            className="sm"
           >
             Got it
-          </button>
+          </Button>
         </div>
       </div>
     </dialog>
