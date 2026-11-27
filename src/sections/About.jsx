@@ -1,25 +1,34 @@
-import { LuCode } from 'react-icons/lu';
+import {
+  LuCode,
+  LuGraduationCap,
+  LuLayers,
+  LuTerminal,
+} from 'react-icons/lu';
 
 const highlights = [
   {
     icon: LuCode,
-    title: 'Title',
-    description: 'Description',
+    title: 'Web Development',
+    description:
+      'Building responsive websites and clean user interfaces using HTML, CSS, Tailwind CSS, JavaScript, and React.',
   },
   {
-    icon: LuCode,
-    title: 'Title',
-    description: 'Description',
+    icon: LuTerminal,
+    title: 'Java & Core Programming',
+    description:
+      'Developing problem-solving and object-oriented skills through Java, Python, and C/C++ applications.',
   },
   {
-    icon: LuCode,
-    title: 'Title',
-    description: 'Description',
+    icon: LuLayers,
+    title: 'Hands-On Projects',
+    description:
+      'Turning ideas into working software, from a PHP and Supabase voting platform to a school website.',
   },
   {
-    icon: LuCode,
-    title: 'Title',
-    description: 'Description',
+    icon: LuGraduationCap,
+    title: 'Continuous Learning',
+    description:
+      'First-year BSIT student actively learning fundamentals of programming in Java',
   },
 ];
 
@@ -45,30 +54,26 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                Voluptas ab, modi eos, delectus officiis molestias ipsam ratione
-                voluptatum autem magnam, totam minus provident. Placeat eveniet
-                officia aliquam illum rerum minus mollitia soluta similique sed
-                error ducimus laboriosam dolores expedita magni corrupti totam
-                quibusdam, labore quia in consequatur architecto! Amet,
-                perspiciatis!
+                I'm Clark Rhazen Ymbang, a first-year Bachelor of Science in
+                Information Technology student based in Santa Barbara, Iloilo,
+                Philippines. I enjoy building clean, responsive websites and
+                writing structured Java applications that solve practical
+                problems.
               </p>
               <p>
-                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Saepe
-                harum, sed dicta alias minima officia. Dicta nobis velit soluta
-                nostrum explicabo, nihil officiis quisquam sapiente, rem non
-                deserunt reiciendis voluptatem tenetur neque perferendis in.
-                Natus necessitatibus dicta, harum dolor nulla officia sint porro
-                eos veniam nisi at quaerat, minima earum.
+                My current focus spans front-end web development with HTML, CSS,
+                Tailwind CSS, JavaScript, and React, alongside core programming
+                in Java, Python, and C/C++. Using tools like Git, GitHub, VS
+                Code, and JetBrains IDEs, I'm steadily growing from classroom
+                fundamentals to real-world projects.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam
-                deserunt numquam, tempore doloremque earum dolores voluptas eos
-                fugit iure odit quia reiciendis incidunt, officia dolore alias
-                temporibus mollitia impedit modi!"
+                "Every project is a chance to write cleaner code, understand how
+                things work under the hood, and build something genuinely
+                useful."
               </p>
             </div>
           </div>
