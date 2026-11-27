@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Message Received</title>
+    <style>
+      @media only screen and (max-width: 600px) {
+        .email-container {
+          width: 100% !important;
+        }
+        .mobile-padding {
+          padding: 24px 18px !important;
+        }
+        .header-padding {
+          padding: 28px 18px 20px 18px !important;
+        }
+        .title-text {
+          font-size: 22px !important;
+          line-height: 1.3 !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      background-color: #12100f;
+      color: #f4f2f0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    "
+  >
+    <table
+      role="presentation"
+      width="100%"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      style="background-color: #12100f; padding: 32px 12px"
+    >
+      <tr>
+        <td align="center">
+          <!-- Main Card -->
+          <table
+            role="presentation"
+            class="email-container"
+            width="600"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            style="
+              width: 100%;
+              max-width: 600px;
+              background-color: #1a1715;
+              border: 1px solid #302824;
+              border-radius: 16px;
+              overflow: hidden;
+            "
+          >
+            <!-- Top Accent Bar -->
+            <tr>
+              <td
+                style="
+                  height: 4px;
+                  background: linear-gradient(90deg, #ff6d1f 0%, #ffb347 100%);
+                  background-color: #ff6d1f;
+                  font-size: 0;
+                  line-height: 0;
+                "
+              >
+                &nbsp;
+              </td>
+            </tr>
+
+            <!-- Header -->
+            <tr>
+              <td
+                class="header-padding"
+                style="
+                  padding: 32px 32px 24px 32px;
+                  border-bottom: 1px solid #302824;
+                "
+              >
+                <span
+                  style="
+                    display: inline-block;
+                    padding: 4px 12px;
+                    border-radius: 999px;
+                    background-color: #261e1a;
+                    border: 1px solid #302824;
+                    color: #ff8547;
+                    font-size: 11px;
+                    font-weight: 600;
+                    letter-spacing: 0.08em;
+                    text-transform: uppercase;
+                  "
+                >
+                  Confirmation
+                </span>
+                <h1
+                  class="title-text"
+                  style="
+                    margin: 14px 0 0 0;
+                    font-size: 26px;
+                    line-height: 1.25;
+                    font-weight: 700;
+                    color: #f4f2f0;
+                  "
+                >
+                  Message Received
+                </h1>
+              </td>
+            </tr>
+
+            <!-- Body -->
+            <tr>
+              <td class="mobile-padding" style="padding: 28px 32px">
+                <p
+                  style="
+                    margin: 0 0 14px 0;
+                    font-size: 15px;
+                    line-height: 1.6;
+                    color: #f4f2f0;
+                  "
+                >
+                  Hi {{firstName}},
+                </p>
+                <p
+                  style="
+                    margin: 0 0 14px 0;
+                    font-size: 15px;
+                    line-height: 1.65;
+                    color: #f4f2f0;
+                  "
+                >
+                  Thank you for reaching out! This is an automated response to
+                  confirm that I have received your message regarding
+                  <strong style="color: #ff8547">{{subject}}</strong>.
+                </p>
+                <p
+                  style="
+                    margin: 0 0 24px 0;
+                    font-size: 15px;
+                    line-height: 1.65;
+                    color: #8f857e;
+                  "
+                >
+                  I will review your inquiry and get back to you as soon as
+                  possible.
+                </p>
+
+                <p
+                  style="
+                    margin: 0 0 12px 0;
+                    font-size: 14px;
+                    line-height: 1.5;
+                    color: #8f857e;
+                  "
+                >
+                  For your records, here is a copy of the message you sent:
+                </p>
+
+                <!-- Message Copy Box -->
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  style="
+                    background-color: #211c19;
+                    border: 1px solid #302824;
+                    border-left: 4px solid #ff6d1f;
+                    border-radius: 12px;
+                    margin-bottom: 28px;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 18px 20px">
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 15px;
+                          line-height: 1.65;
+                          color: #f4f2f0;
+                          white-space: pre-wrap;
+                          word-break: break-word;
+                        "
+                      >
+                        &gt; {{message}}
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Sign-off -->
+                <p
+                  style="
+                    margin: 0 0 4px 0;
+                    font-size: 15px;
+                    line-height: 1.6;
+                    color: #8f857e;
+                  "
+                >
+                  Best regards,
+                </p>
+                <p
+                  style="
+                    margin: 0;
+                    font-size: 16px;
+                    font-weight: 700;
+                    color: #f4f2f0;
+                  "
+                >
+                  Clark Rhazen Ymbang
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer with Contact Info from Contact.jsx -->
+            <tr>
+              <td
+                class="mobile-padding"
+                style="
+                  padding: 20px 32px;
+                  background-color: #211c19;
+                  border-top: 1px solid #302824;
+                  font-size: 12px;
+                  line-height: 1.6;
+                  color: #8f857e;
+                "
+              >
+                <p style="margin: 0 0 4px 0">
+                  Email:
+                  <a
+                    href="mailto:clarkrhazen.ymbang0823@gmail.com"
+                    style="color: #ff8547; text-decoration: none"
+                  >
+                    clarkrhazen.ymbang0823@gmail.com
+                  </a>
+                </p>
+                <p style="margin: 0 0 4px 0">
+                  Phone:
+                  <a
+                    href="tel:+639508910331"
+                    style="color: #f4f2f0; text-decoration: none"
+                  >
+                    +63 (950) 891-0331
+                  </a>
+                </p>
+                <p style="margin: 0">
+                  Location: Santa Barbara, Iloilo Province, Philippines
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
