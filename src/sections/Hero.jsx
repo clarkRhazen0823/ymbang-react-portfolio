@@ -2,22 +2,25 @@ import { AnimatedBorderButton } from '@/components/AnimatedBorderButton';
 import { Button } from '@/components/Button';
 import { FloatingParticles } from '@/components/FloatingParticles';
 import {
-  FaAngleDown,
   FaCss3Alt,
-  FaFacebook,
   FaGitAlt,
-  FaGithub,
   FaHtml5,
-  FaInstagram,
   FaJava,
   FaJs,
-  FaLinkedin,
   FaNodeJs,
   FaPython,
   FaReact,
 } from 'react-icons/fa6';
 
-import { LuArrowRight, LuDownload } from 'react-icons/lu';
+import {
+  LuArrowRight,
+  LuChevronDown,
+  LuDownload,
+  LuFacebook,
+  LuGithub,
+  LuInstagram,
+  LuLinkedin,
+} from 'react-icons/lu';
 
 import {
   SiApachenetbeanside,
@@ -46,7 +49,7 @@ const skills = [
   { icon: SiApachenetbeanside, label: 'Apache NetBeans' },
   { icon: SiJetbrains, label: 'JetBrains IDEs' },
   { icon: FaGitAlt, label: 'Git' },
-  { icon: FaGithub, label: 'Github' },
+  { icon: LuGithub, label: 'Github' },
   { icon: SiXampp, label: 'XAMPP' },
   { icon: FaPython, label: 'UV (venv for Python)' },
   { icon: VscTerminalPowershell, label: 'Powershell' },
@@ -118,10 +121,10 @@ export const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-300">
               <span className="text-sm text-muted-foreground">Follow me:</span>
               {[
-                { icon: FaGithub, href: '#' },
-                { icon: FaLinkedin, href: '#' },
-                { icon: FaFacebook, href: '#' },
-                { icon: FaInstagram, href: '#' },
+                { icon: LuGithub, href: '#' },
+                { icon: LuLinkedin, href: '#' },
+                { icon: LuFacebook, href: '#' },
+                { icon: LuInstagram, href: '#' },
               ].map((social, idx) => (
                 <a
                   key={idx}
@@ -197,7 +200,7 @@ export const Hero = () => {
           className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group"
         >
           <span className="text-xs uppercase tracking-wider">Scroll</span>
-          <FaAngleDown className="w-6 h-6 animate-bounce" />
+          <LuChevronDown className="w-6 h-6 animate-bounce" />
         </a>
       </div>
     </section>

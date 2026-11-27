@@ -1,6 +1,6 @@
 import { Button } from '@/components/Button';
 import { useEffect, useState } from 'react';
-import { FaBars, FaGithub, FaXmark } from 'react-icons/fa6';
+import { LuGithub, LuMenu, LuX } from 'react-icons/lu';
 
 const navLinks = [
   { href: '#hero', label: 'Home' },
@@ -60,7 +60,7 @@ export const Navbar = () => {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <FaGithub /> Open Github
+            <LuGithub /> Open Github
           </Button>
         </div>
 
@@ -69,7 +69,7 @@ export const Navbar = () => {
           className="md:hidden p-2 text-foreground cursor-pointer"
           onClick={() => setIsMobileMenuOpen((prev) => !prev)}
         >
-          {isMobileMenuOpen ? <FaXmark size={24} /> : <FaBars size={24} />}
+          {isMobileMenuOpen ? <LuX size={24} /> : <LuMenu size={24} />}
         </button>
       </nav>
 
@@ -89,7 +89,7 @@ export const Navbar = () => {
             ))}
 
             <Button onClick={() => setIsMobileMenuOpen(false)}>
-              <FaGithub /> Open Github
+              <LuGithub /> Open Github
             </Button>
           </div>
         </div>

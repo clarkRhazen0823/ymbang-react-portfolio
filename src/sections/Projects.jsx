@@ -1,8 +1,11 @@
 import { AnimatedBorderButton } from '@/components/AnimatedBorderButton';
 import { UnavailableDialog } from '@/components/UnavailableDialog';
 import { useState } from 'react';
-import { FaGithub } from 'react-icons/fa6';
-import { LuArrowUpRight, LuSquareArrowOutUpRight } from 'react-icons/lu';
+import {
+  LuArrowUpRight,
+  LuGithub,
+  LuSquareArrowOutUpRight,
+} from 'react-icons/lu';
 
 const projects = [
   {
@@ -108,7 +111,7 @@ export const Projects = () => {
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                     target="_blank"
                   >
-                    <FaGithub className="w-5 h-5" />
+                    <LuGithub className="w-5 h-5" />
                   </a>
                 </div>
               </div>

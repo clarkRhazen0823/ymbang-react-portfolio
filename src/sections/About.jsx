@@ -1,23 +1,23 @@
-import { FaCode } from 'react-icons/fa6';
+import { LuCode } from 'react-icons/lu';
 
 const highlights = [
   {
-    icon: FaCode,
+    icon: LuCode,
     title: 'Title',
     description: 'Description',
   },
   {
-    icon: FaCode,
+    icon: LuCode,
     title: 'Title',
     description: 'Description',
   },
   {
-    icon: FaCode,
+    icon: LuCode,
     title: 'Title',
     description: 'Description',
   },
   {
-    icon: FaCode,
+    icon: LuCode,
     title: 'Title',
     description: 'Description',
   },
