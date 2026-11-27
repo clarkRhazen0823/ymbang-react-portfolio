@@ -1,6 +1,6 @@
 import { Button } from '@/components/Button';
 import emailjs from '@emailjs/browser';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   LuCircleAlert,
   LuCircleCheck,
@@ -8,6 +8,7 @@ import {
   LuMapPin,
   LuPhone,
   LuSend,
+  LuX,
 } from 'react-icons/lu';
 
 const contactInfo = [
@@ -45,6 +46,16 @@ export const Contact = () => {
     type: null,
     message: '',
   });
+
+  useEffect(() => {
+    if (!submitStatus.type) return;
+
+    const timer = setTimeout(() => {
+      setSubmitStatus({ type: null, message: '' });
+    }, 5000);
+
+    return () => clearTimeout(timer);
+  }, [submitStatus.type]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -113,6 +124,32 @@ export const Contact = () => {
   };
   return (
     <section id="contact" className="py-32 relative overflow-hidden">
+      {submitStatus.type && (
+        <div
+          role="status"
+          aria-live="polite"
+          className={`fixed top-20 right-4 left-4 sm:left-auto sm:right-6 z-50 max-w-md flex items-center gap-3 p-4 rounded-xl glass-strong shadow-lg animate-fade-in ${
+            submitStatus.type === 'success'
+              ? 'border-green-500/30 text-green-400'
+              : 'border-red-500/30 text-red-400'
+          }`}
+        >
+          {submitStatus.type === 'success' ? (
+            <LuCircleCheck className="w-5 h-5 shrink-0" />
+          ) : (
+            <LuCircleAlert className="w-5 h-5 shrink-0" />
+          )}
+          <p className="text-sm flex-1">{submitStatus.message}</p>
+          <button
+            type="button"
+            aria-label="Dismiss notification"
+            onClick={() => setSubmitStatus({ type: null, message: '' })}
+            className="p-1 rounded-lg hover:bg-surface/80 transition-colors cursor-pointer shrink-0"
+          >
+            <LuX className="w-4 h-4" />
+          </button>
+        </div>
+      )}
       <div className="absolute top-0 left-0 w-full h-full">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-highlight/5 rounded-full blur-3xl" />
@@ -249,24 +286,6 @@ export const Contact = () => {
                   </>
                 )}
               </Button>
-
-              {submitStatus.type && (
-                <div
-                  className={`flex items-center gap-3
-                    p-4 rounded-xl ${
-                      submitStatus.type === 'success'
-                        ? 'bg-green-500/10 border border-green-500/20 text-green-400'
-                        : 'bg-red-500/10 border border-red-500/20 text-red-400'
-                    }`}
-                >
-                  {submitStatus.type === 'success' ? (
-                    <LuCircleCheck className="w-5 h-5 shrink-0" />
-                  ) : (
-                    <LuCircleAlert className="w-5 h-5 shrink-0" />
-                  )}
-                  <p className="text-sm">{submitStatus.message}</p>
-                </div>
-              )}
             </form>
           </div>
 
