@@ -11,7 +11,7 @@ const projects = [
   {
     title: 'Click to Vote',
     description: 'Description',
-    image: '/public/projects/project1.png',
+    image: '/public/projects/click-to-vote.png',
     tags: ['HTML', 'CSS', 'JavaScript', 'PHP', 'Supabase'],
     link: 'n/a',
     github: '#',
@@ -19,10 +19,10 @@ const projects = [
   {
     title: 'PAPSI School Website (Ongoing)',
     description: 'Description',
-    image: '/public/projects/project2.png',
+    image: '/public/projects/school-website.png',
     tags: ['HTML', 'CSS'],
-    link: 'http://clarkrhazen0823.github.io/CC201_Ymbang_FinalProject',
-    github: 'https://github.com/clarkRhazen0823/CC201_Ymbang_FinalProject',
+    link: 'n/a',
+    github: 'n/a',
   },
 ];
 
@@ -143,7 +143,7 @@ export const Projects = () => {
 
         {/* View All CTA */}
         <div className="text-center mt-12 animate-fade-in animation-delay-500">
-          <AnimatedBorderButton >
+          <AnimatedBorderButton>
             <LuSquareArrowOutUpRight className="h-5 w-5" />
             View All Projects
           </AnimatedBorderButton>
