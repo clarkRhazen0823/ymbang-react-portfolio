@@ -1,34 +1,34 @@
 import {
   LuCode,
-  LuGraduationCap,
-  LuLayers,
+  LuLayoutDashboard,
+  LuServer,
   LuTerminal,
 } from 'react-icons/lu';
 
 const highlights = [
   {
     icon: LuCode,
-    title: 'Web Development',
+    title: 'Web Development & Deployment',
     description:
-      'Building responsive websites and clean user interfaces using HTML, CSS, Tailwind CSS, JavaScript, and React.',
+      'Building responsive websites and portfolios with HTML, CSS, Tailwind CSS, JavaScript, and React, with hands-on hosting, DNS setup, and GitHub Pages/InfinityFree deployment.',
+  },
+  {
+    icon: LuServer,
+    title: 'Web & Voting Systems',
+    description:
+      'Developing role-based web applications and structured backends—such as Click to Vote using .NET technologies and Supabase—to replace manual workflows.',
+  },
+  {
+    icon: LuLayoutDashboard,
+    title: 'Interactive UI & Dashboards',
+    description:
+      'Crafting intuitive interfaces and live telemetry dashboards with dynamic data rendering, backed by a 92.50 System Usability Scale (SUS) score.',
   },
   {
     icon: LuTerminal,
-    title: 'Java & Core Programming',
+    title: 'Programming & Dev Workflow',
     description:
-      'Developing problem-solving and object-oriented skills through Java, Python, and C/C++ applications.',
-  },
-  {
-    icon: LuLayers,
-    title: 'Hands-On Projects',
-    description:
-      'Turning ideas into working software, from a PHP and Supabase voting platform to a school website.',
-  },
-  {
-    icon: LuGraduationCap,
-    title: 'Continuous Learning',
-    description:
-      'First-year BSIT student actively learning fundamentals of programming in Java',
+      'Writing clean code in Java, Python, and C/C++ using VS Code, Apache NetBeans, JetBrains IDEs, Git/GitHub, XAMPP, and Python virtual environments.',
   },
 ];
 
@@ -36,48 +36,49 @@ export const About = () => {
   return (
     <section id="about" className="relative py-32 overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-16 items-center ">
-          {/* Left Column */}
-          <div className="space-y-8 ">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
+          {/* Left Column - Professional Summary */}
+          <div className="space-y-8">
             <div className="animate-fade-in">
               <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase">
                 About Me
               </span>
             </div>
+
             <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-secondary-foreground">
-              Building the future,
+              Practical web solutions,
               <br />
               <span className="font-serif italic font-normal text-white">
-                one component at a time.
+                built from real-world projects.
               </span>
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm Clark Rhazen Ymbang, a first-year Bachelor of Science in
-                Information Technology student based in Santa Barbara, Iloilo,
-                Philippines. I enjoy building clean, responsive websites and
-                writing structured Java applications that solve practical
-                problems.
+                I'm Clark Rhazen G. Ymbang, a Bachelor of Science in Information
+                Technology student at West Visayas State University based in
+                Santa Barbara, Iloilo, Philippines. I focus on web development,
+                responsive user interfaces, and reliable software that
+                streamlines everyday workflows.
               </p>
               <p>
-                My current focus spans front-end web development with HTML, CSS,
-                Tailwind CSS, JavaScript, and React, alongside core programming
-                in Java, Python, and C/C++. Using tools like Git, GitHub, VS
-                Code, and JetBrains IDEs, I'm steadily growing from classroom
-                fundamentals to real-world projects.
+                Through my work immersion at Iloilo Science and Technology
+                University and my capstone project, Click to Vote, I've deployed
+                live websites, built role-based platforms with .NET and
+                Supabase, and worked across Java, Python, C/C++, HTML, CSS,
+                Tailwind CSS, JavaScript, and React.
               </p>
             </div>
 
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-lg font-medium italic text-foreground">
-                "Every project is a chance to write cleaner code, understand how
-                things work under the hood, and build something genuinely
-                useful."
+                "Great things in business are never done by one person; they're
+                done by a team of people." – Steve Jobs
               </p>
             </div>
           </div>
-          {/* Right Column - 	Highlights */}
+
+          {/* Right Column - Highlights & Capabilities */}
           <div className="grid sm:grid-cols-2 gap-6">
             {highlights.map((item, idx) => (
               <div

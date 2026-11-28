@@ -73,7 +73,7 @@ export const Hero = () => {
 
       {/* Orange Dots */}
       <FloatingParticles />
-
+      {/* Bridging  and  */}
       {/* Content */}
       <div className="container mx-auto px-6 pt-32 pb-30 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -85,17 +85,16 @@ export const Hero = () => {
                 BS Information Technology - Student
               </span>
             </div>
-
             {/* Headline */}
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Building <span className="text-primary glow-text">Clean</span>{' '}
+                Bridging{' '}
+                <span className="text-primary glow-text">human needs</span>{' '}
                 <br />
-                Websites and <br />
+                and {' '}
                 <span className="font-serif italic font-normal text-white">
-                  Java
-                </span>{' '}
-                Applications.
+                  practical technology.
+                </span>
               </h1>
 
               <p className="text-md text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
