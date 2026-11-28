@@ -12,7 +12,7 @@ const projects = [
     title: 'Click to Vote',
     description:
       'A digital voting system built for the Iloilo National High School SHS Learner Government elections, featuring role-based access, live monitoring, automated tallying, and audit trails—rated "Excellent" (ISO/IEC 25010) and "Acceptable" (92.50 SUS).',
-    image: '/public/projects/click-to-vote.png',
+    image: '/projects/click-to-vote.png',
     tags: ['HTML', 'CSS', 'JavaScript', 'PHP', 'Supabase'],
     link: 'n/a',
     github: '#',
@@ -21,7 +21,7 @@ const projects = [
     title: 'School Website for Philippine American Progress School, Inc.',
     description:
       'A responsive 5-page institutional website prototype for my alma mater, Philippine American Progress School, Inc., centralizing school history, academic tracks, faculty directory, and campus inquiries—with a planned Phase 2 full-stack upgrade.',
-    image: '/public/projects/school-website.png',
+    image: '/projects/school-website.png',
     tags: ['HTML', 'CSS'],
     link: 'n/a',
     github: 'n/a',
