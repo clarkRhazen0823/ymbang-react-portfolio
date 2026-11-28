@@ -56,7 +56,7 @@ export const Navbar = () => {
         <div className="hidden md:block">
           <Button
             size="sm"
-            href="https://github.com/clarkRhazen0823"
+            href="https://github.com/clarkRhazen0823/Portfolio-v2"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -88,7 +88,13 @@ export const Navbar = () => {
               </a>
             ))}
 
-            <Button onClick={() => setIsMobileMenuOpen(false)}>
+            <Button
+              size="sm"
+              href="https://github.com/clarkRhazen0823/Portfolio-v2"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
               <LuGithub /> Open Github
             </Button>
           </div>

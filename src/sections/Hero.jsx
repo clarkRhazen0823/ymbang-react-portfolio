@@ -37,21 +37,21 @@ import { VscTerminalPowershell } from 'react-icons/vsc';
 const skills = [
   { icon: FaJava, label: 'Java' },
   { icon: FaPython, label: 'Python' },
+  { icon: FaPython, label: 'UV (venv)' },
   { icon: SiCplusplus, label: 'C/C++' },
   { icon: FaHtml5, label: 'HTML' },
   { icon: FaCss3Alt, label: 'CSS' },
   { icon: SiTailwindcss, label: 'Tailwind CSS' },
   { icon: FaJs, label: 'JavaScript' },
   { icon: FaNodeJs, label: 'Node.JS' },
-  { icon: SiVite, label: 'Vite' },
   { icon: FaReact, label: 'React' },
+  { icon: SiVite, label: 'Vite' },
   { icon: DiVisualstudio, label: 'Visual Studio Code' },
   { icon: SiApachenetbeanside, label: 'Apache NetBeans' },
   { icon: SiJetbrains, label: 'JetBrains IDEs' },
+  { icon: SiXampp, label: 'XAMPP' },
   { icon: FaGitAlt, label: 'Git' },
   { icon: LuGithub, label: 'Github' },
-  { icon: SiXampp, label: 'XAMPP' },
-  { icon: FaPython, label: 'UV (venv for Python)' },
   { icon: VscTerminalPowershell, label: 'Powershell' },
 ];
 
@@ -91,7 +91,7 @@ export const Hero = () => {
                 Bridging{' '}
                 <span className="text-primary glow-text">human needs</span>{' '}
                 <br />
-                and {' '}
+                and{' '}
                 <span className="font-serif italic font-normal text-white">
                   practical technology.
                 </span>
@@ -107,7 +107,7 @@ export const Hero = () => {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button>
+              <Button href="#contact">
                 Contact Me <LuArrowRight className="w-5 h-5" />
               </Button>
               <AnimatedBorderButton>
@@ -120,10 +120,19 @@ export const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-300">
               <span className="text-sm text-muted-foreground">Follow me:</span>
               {[
-                { icon: LuGithub, href: '#' },
+                {
+                  icon: LuGithub,
+                  href: 'https://github.com/clarkRhazen0823',
+                },
                 { icon: LuLinkedin, href: '#' },
-                { icon: LuFacebook, href: '#' },
-                { icon: LuInstagram, href: '#' },
+                {
+                  icon: LuFacebook,
+                  href: 'https://www.facebook.com/clark.ie0823',
+                },
+                {
+                  icon: LuInstagram,
+                  href: 'https://www.instagram.com/ybn.rzn/',
+                },
               ].map((social, idx) => (
                 <a
                   key={idx}
