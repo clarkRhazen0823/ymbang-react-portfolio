@@ -1,6 +1,6 @@
-import { useEffect, useRef } from 'react';
-import { LuCircleAlert, LuX } from 'react-icons/lu';
-import { Button } from '@/components/Button';
+import { Button } from "@/components/Button";
+import { useEffect, useRef } from "react";
+import { LuCircleAlert, LuX } from "react-icons/lu";
 
 export const UnavailableDialog = ({ isOpen, onClose, projectTitle, type }) => {
   const dialogRef = useRef(null);
@@ -47,17 +47,13 @@ export const UnavailableDialog = ({ isOpen, onClose, projectTitle, type }) => {
         </div>
 
         <p className="text-sm text-muted-foreground leading-relaxed">
-          The <span className="text-foreground font-medium">{type}</span> for{' '}
+          The <span className="text-foreground font-medium">{type}</span> for{" "}
           <span className="text-foreground font-medium">{projectTitle}</span> is
           currently private or unavailable to the public.
         </p>
 
         <div className="pt-2 flex justify-end">
-          <Button
-            type="button"
-            onClick={onClose}
-            className="sm"
-          >
+          <Button type="button" onClick={onClose} className="sm">
             Got it
           </Button>
         </div>

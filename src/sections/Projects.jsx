@@ -1,42 +1,42 @@
-import { AnimatedBorderButton } from '@/components/AnimatedBorderButton';
-import { UnavailableDialog } from '@/components/UnavailableDialog';
-import { useState } from 'react';
+import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
+import { UnavailableDialog } from "@/components/UnavailableDialog";
+import { useState } from "react";
 import {
   LuArrowUpRight,
   LuGithub,
   LuSquareArrowOutUpRight,
-} from 'react-icons/lu';
+} from "react-icons/lu";
 
 const projects = [
   {
-    title: 'Click to Vote',
+    title: "Click to Vote",
     description:
       'A digital voting system built for the Iloilo National High School SHS Learner Government elections, featuring role-based access, live monitoring, automated tallying, and audit trails—rated "Excellent" (ISO/IEC 25010) and "Acceptable" (92.50 SUS).',
-    image: '/projects/click-to-vote.png',
-    tags: ['HTML', 'CSS', 'JavaScript', 'PHP', 'Supabase'],
-    link: 'n/a',
-    github: '#',
+    image: "/projects/click-to-vote.png",
+    tags: ["HTML", "CSS", "JavaScript", "PHP", "Supabase"],
+    link: "n/a",
+    github: "#",
   },
   {
-    title: 'School Website for Philippine American Progress School, Inc.',
+    title: "School Website for Philippine American Progress School, Inc.",
     description:
-      'A responsive 5-page institutional website prototype for my alma mater, Philippine American Progress School, Inc., centralizing school history, academic tracks, faculty directory, and campus inquiries—with a planned Phase 2 full-stack upgrade.',
-    image: '/projects/school-website.png',
-    tags: ['HTML', 'CSS'],
-    link: 'n/a',
-    github: 'n/a',
+      "A responsive 5-page institutional website prototype for my alma mater, Philippine American Progress School, Inc., centralizing school history, academic tracks, faculty directory, and campus inquiries—with a planned Phase 2 full-stack upgrade.",
+    image: "/projects/school-website.png",
+    tags: ["HTML", "CSS"],
+    link: "n/a",
+    github: "n/a",
   },
 ];
 
 export const Projects = () => {
   const [modal, setModal] = useState({
     isOpen: false,
-    projectTitle: '',
-    type: '',
+    projectTitle: "",
+    type: "",
   });
 
   const handleLinkClick = (e, url, projectTitle, type) => {
-    if (url === 'n/a' || url === '#' || !url) {
+    if (url === "n/a" || url === "#" || !url) {
       e.preventDefault();
       setModal({ isOpen: true, projectTitle, type });
     }
@@ -56,14 +56,14 @@ export const Projects = () => {
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
             Projects that
             <span className="font-serif italic font-normal text-white">
-              {' '}
+              {" "}
               make an impact
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
             A selection of academic and personal web projects I've built while
-            sharpening my skills in front-end layout, interactivity, and
-            backend integration.
+            sharpening my skills in front-end layout, interactivity, and backend
+            integration.
           </p>
         </div>
 
@@ -92,7 +92,7 @@ export const Projects = () => {
                         e,
                         project.link,
                         project.title,
-                        'Live Demo'
+                        "Live Demo"
                       )
                     }
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
@@ -107,7 +107,7 @@ export const Projects = () => {
                         e,
                         project.github,
                         project.title,
-                        'GitHub Repository'
+                        "GitHub Repository"
                       )
                     }
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"

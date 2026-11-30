@@ -1,6 +1,6 @@
-import { AnimatedBorderButton } from '@/components/AnimatedBorderButton';
-import { Button } from '@/components/Button';
-import { FloatingParticles } from '@/components/FloatingParticles';
+import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
+import { Button } from "@/components/Button";
+import { FloatingParticles } from "@/components/FloatingParticles";
 import {
   FaCss3Alt,
   FaGitAlt,
@@ -10,7 +10,7 @@ import {
   FaNodeJs,
   FaPython,
   FaReact,
-} from 'react-icons/fa6';
+} from "react-icons/fa6";
 
 import {
   LuArrowRight,
@@ -20,7 +20,7 @@ import {
   LuGithub,
   LuInstagram,
   LuLinkedin,
-} from 'react-icons/lu';
+} from "react-icons/lu";
 
 import {
   SiApachenetbeanside,
@@ -29,30 +29,30 @@ import {
   SiTailwindcss,
   SiVite,
   SiXampp,
-} from 'react-icons/si';
+} from "react-icons/si";
 
-import { DiVisualstudio } from 'react-icons/di';
-import { VscTerminalPowershell } from 'react-icons/vsc';
+import { DiVisualstudio } from "react-icons/di";
+import { VscTerminalPowershell } from "react-icons/vsc";
 
 const skills = [
-  { icon: FaJava, label: 'Java' },
-  { icon: FaPython, label: 'Python' },
-  { icon: FaPython, label: 'UV (venv)' },
-  { icon: SiCplusplus, label: 'C/C++' },
-  { icon: FaHtml5, label: 'HTML' },
-  { icon: FaCss3Alt, label: 'CSS' },
-  { icon: SiTailwindcss, label: 'Tailwind CSS' },
-  { icon: FaJs, label: 'JavaScript' },
-  { icon: FaNodeJs, label: 'Node.JS' },
-  { icon: FaReact, label: 'React' },
-  { icon: SiVite, label: 'Vite' },
-  { icon: DiVisualstudio, label: 'Visual Studio Code' },
-  { icon: SiApachenetbeanside, label: 'Apache NetBeans' },
-  { icon: SiJetbrains, label: 'JetBrains IDEs' },
-  { icon: SiXampp, label: 'XAMPP' },
-  { icon: FaGitAlt, label: 'Git' },
-  { icon: LuGithub, label: 'Github' },
-  { icon: VscTerminalPowershell, label: 'Powershell' },
+  { icon: FaJava, label: "Java" },
+  { icon: FaPython, label: "Python" },
+  { icon: FaPython, label: "UV (venv)" },
+  { icon: SiCplusplus, label: "C/C++" },
+  { icon: FaHtml5, label: "HTML" },
+  { icon: FaCss3Alt, label: "CSS" },
+  { icon: SiTailwindcss, label: "Tailwind CSS" },
+  { icon: FaJs, label: "JavaScript" },
+  { icon: FaNodeJs, label: "Node.JS" },
+  { icon: FaReact, label: "React" },
+  { icon: SiVite, label: "Vite" },
+  { icon: DiVisualstudio, label: "Visual Studio Code" },
+  { icon: SiApachenetbeanside, label: "Apache NetBeans" },
+  { icon: SiJetbrains, label: "JetBrains IDEs" },
+  { icon: SiXampp, label: "XAMPP" },
+  { icon: FaGitAlt, label: "Git" },
+  { icon: LuGithub, label: "Github" },
+  { icon: VscTerminalPowershell, label: "Powershell" },
 ];
 
 export const Hero = () => {
@@ -88,10 +88,10 @@ export const Hero = () => {
             {/* Headline */}
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Bridging{' '}
-                <span className="text-primary glow-text">human needs</span>{' '}
+                Bridging{" "}
+                <span className="text-primary glow-text">human needs</span>{" "}
                 <br />
-                and{' '}
+                and{" "}
                 <span className="font-serif italic font-normal text-white">
                   practical technology.
                 </span>
@@ -122,16 +122,16 @@ export const Hero = () => {
               {[
                 {
                   icon: LuGithub,
-                  href: 'https://github.com/clarkRhazen0823',
+                  href: "https://github.com/clarkRhazen0823",
                 },
-                { icon: LuLinkedin, href: '#' },
+                { icon: LuLinkedin, href: "#" },
                 {
                   icon: LuFacebook,
-                  href: 'https://www.facebook.com/clark.ie0823',
+                  href: "https://www.facebook.com/clark.ie0823",
                 },
                 {
                   icon: LuInstagram,
-                  href: 'https://www.instagram.com/ybn.rzn/',
+                  href: "https://www.instagram.com/ybn.rzn/",
                 },
               ].map((social, idx) => (
                 <a

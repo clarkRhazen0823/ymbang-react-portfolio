@@ -1,17 +1,17 @@
-import { LuFacebook, LuGithub, LuInstagram, LuLinkedin } from 'react-icons/lu';
+import { LuFacebook, LuGithub, LuInstagram, LuLinkedin } from "react-icons/lu";
 
 const socialLinks = [
-  { icon: LuGithub, href: '#' },
-  { icon: LuLinkedin, href: '#' },
-  { icon: LuFacebook,	 href: '#' },
-  { icon: LuInstagram, href: '#' },
+  { icon: LuGithub, href: "#" },
+  { icon: LuLinkedin, href: "#" },
+  { icon: LuFacebook, href: "#" },
+  { icon: LuInstagram, href: "#" },
 ];
 
 const footerLinks = [
-  { href: '#hero', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#project', label: 'Projects' },
-  { href: '#contact', label: 'Contact Me' },
+  { href: "#hero", label: "Home" },
+  { href: "#about", label: "About" },
+  { href: "#project", label: "Projects" },
+  { href: "#contact", label: "Contact Me" },
 ];
 
 export const Footer = () => {

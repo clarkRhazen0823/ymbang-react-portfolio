@@ -1,6 +1,6 @@
-import { Button } from '@/components/Button';
-import emailjs from '@emailjs/browser';
-import { useEffect, useState } from 'react';
+import { Button } from "@/components/Button";
+import emailjs from "@emailjs/browser";
+import { useEffect, useState } from "react";
 import {
   LuCircleAlert,
   LuCircleCheck,
@@ -9,49 +9,49 @@ import {
   LuPhone,
   LuSend,
   LuX,
-} from 'react-icons/lu';
+} from "react-icons/lu";
 
 const contactInfo = [
   {
     icon: LuMail,
-    label: 'Email',
-    value: 'clarkrhazen.ymbang0823@gmail.com',
-    href: 'mailto:clarkrhazen.ymbang0823@gmail.com',
+    label: "Email",
+    value: "clarkrhazen.ymbang0823@gmail.com",
+    href: "mailto:clarkrhazen.ymbang0823@gmail.com",
   },
   {
     icon: LuPhone,
-    label: 'Phone',
-    value: '+63 (950) 891-0331',
-    href: 'tel:+639508910331',
+    label: "Phone",
+    value: "+63 (950) 891-0331",
+    href: "tel:+639508910331",
   },
   {
     icon: LuMapPin,
-    label: 'Location',
-    value: 'Santa Barbara, Iloilo Province, Philippines',
-    href: '#',
+    label: "Location",
+    value: "Santa Barbara, Iloilo Province, Philippines",
+    href: "#",
   },
 ];
 
 export const Contact = () => {
   const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    subject: '',
-    message: '',
+    name: "",
+    email: "",
+    phone: "",
+    subject: "",
+    message: "",
   });
 
   const [isLoading, setIsLoading] = useState(false);
   const [submitStatus, setSubmitStatus] = useState({
     type: null,
-    message: '',
+    message: "",
   });
 
   useEffect(() => {
     if (!submitStatus.type) return;
 
     const timer = setTimeout(() => {
-      setSubmitStatus({ type: null, message: '' });
+      setSubmitStatus({ type: null, message: "" });
     }, 5000);
 
     return () => clearTimeout(timer);
@@ -61,7 +61,7 @@ export const Contact = () => {
     e.preventDefault();
 
     setIsLoading(true);
-    setSubmitStatus({ type: null, message: '' });
+    setSubmitStatus({ type: null, message: "" });
     try {
       const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
       const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
@@ -70,7 +70,7 @@ export const Contact = () => {
 
       if (!serviceId || !templateId || !autoReplyId || !publicKey) {
         throw new Error(
-          'EmailJS configuration is missing. Please check your environment variables. Thank you.'
+          "EmailJS configuration is missing. Please check your environment variables. Thank you."
         );
       }
       const firstName = formData.name.trim().split(/\s+/)[0] || formData.name;
@@ -85,7 +85,7 @@ export const Contact = () => {
           phone: formData.phone,
           subject: formData.subject,
           message: formData.message,
-          to_email: 'clarkrhazen.ymbang0823@gmail.com',
+          to_email: "clarkrhazen.ymbang0823@gmail.com",
           reply_to: formData.email,
         },
         publicKey
@@ -105,18 +105,18 @@ export const Contact = () => {
         publicKey
       );
       setSubmitStatus({
-        type: 'success',
+        type: "success",
         message: "Message sent successfully! I'll get back to you soon.",
       });
-      setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
+      setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
     } catch (err) {
-      console.log('EmailJS Error:', err);
+      console.log("EmailJS Error:", err);
       setSubmitStatus({
-        type: 'error',
+        type: "error",
         message:
           err.text ||
           err.message ||
-          'Failed to send message. Please try again later.',
+          "Failed to send message. Please try again later.",
       });
     } finally {
       setIsLoading(false);
@@ -129,12 +129,12 @@ export const Contact = () => {
           role="status"
           aria-live="polite"
           className={`fixed top-20 right-4 left-4 sm:left-auto sm:right-6 z-50 max-w-md flex items-center gap-3 p-4 rounded-xl glass-strong shadow-lg animate-fade-in ${
-            submitStatus.type === 'success'
-              ? 'border-green-500/30 text-green-400'
-              : 'border-red-500/30 text-red-400'
+            submitStatus.type === "success"
+              ? "border-green-500/30 text-green-400"
+              : "border-red-500/30 text-red-400"
           }`}
         >
-          {submitStatus.type === 'success' ? (
+          {submitStatus.type === "success" ? (
             <LuCircleCheck className="w-5 h-5 shrink-0" />
           ) : (
             <LuCircleAlert className="w-5 h-5 shrink-0" />
@@ -143,7 +143,7 @@ export const Contact = () => {
           <button
             type="button"
             aria-label="Dismiss notification"
-            onClick={() => setSubmitStatus({ type: null, message: '' })}
+            onClick={() => setSubmitStatus({ type: null, message: "" })}
             className="p-1 rounded-lg hover:bg-surface/80 transition-colors cursor-pointer shrink-0"
           >
             <LuX className="w-4 h-4" />
@@ -162,7 +162,7 @@ export const Contact = () => {
             Get In Touch
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            Let's build{' '}
+            Let's build{" "}
             <span className="font-serif italic font-normal text-white">
               something great.
             </span>
@@ -326,7 +326,7 @@ export const Contact = () => {
                 I am currently focused on my studies, so my availability for new
                 projects and freelance work is limited. Please feel free to
                 reach out with project details, and I will reply as soon as I
-                have a free window.{' '}
+                have a free window.{" "}
               </p>
             </div>
           </div>

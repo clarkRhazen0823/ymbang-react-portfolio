@@ -3,32 +3,32 @@ import {
   LuLayoutDashboard,
   LuServer,
   LuTerminal,
-} from 'react-icons/lu';
+} from "react-icons/lu";
 
 const highlights = [
   {
     icon: LuCode,
-    title: 'Web Development & Deployment',
+    title: "Web Development & Deployment",
     description:
-      'Building responsive websites and portfolios with HTML, CSS, Tailwind CSS, JavaScript, and React, with hands-on hosting, DNS setup, and GitHub Pages/InfinityFree deployment.',
+      "Building responsive websites and portfolios with HTML, CSS, Tailwind CSS, JavaScript, and React, with hands-on hosting, DNS setup, and GitHub Pages/InfinityFree deployment.",
   },
   {
     icon: LuServer,
-    title: 'Web & Voting Systems',
+    title: "Web & Voting Systems",
     description:
-      'Developing role-based web applications and structured backends—such as Click to Vote using .NET technologies and Supabase—to replace manual workflows.',
+      "Developing role-based web applications and structured backends—such as Click to Vote using .NET technologies and Supabase—to replace manual workflows.",
   },
   {
     icon: LuLayoutDashboard,
-    title: 'Interactive UI & Dashboards',
+    title: "Interactive UI & Dashboards",
     description:
-      'Crafting intuitive interfaces and live telemetry dashboards with dynamic data rendering, backed by a 92.50 System Usability Scale (SUS) score.',
+      "Crafting intuitive interfaces and live telemetry dashboards with dynamic data rendering, backed by a 92.50 System Usability Scale (SUS) score.",
   },
   {
     icon: LuTerminal,
-    title: 'Programming & Dev Workflow',
+    title: "Programming & Dev Workflow",
     description:
-      'Writing clean code in Java, Python, and C/C++ using VS Code, Apache NetBeans, JetBrains IDEs, Git/GitHub, XAMPP, and Python virtual environments.',
+      "Writing clean code in Java, Python, and C/C++ using VS Code, Apache NetBeans, JetBrains IDEs, Git/GitHub, XAMPP, and Python virtual environments.",
   },
 ];
 
